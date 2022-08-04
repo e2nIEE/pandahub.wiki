@@ -2,8 +2,8 @@
 
 **04.08.2022**
 
-* updates regarding type casting?
-* Why does "convert_dataframes_to_dicts" try to encode all metadata as json? --> _get_net_from_db_by_id fails, when metadata is not json
+* updates regarding type casting? --> nothing new, yet
+* Why does "convert_dataframes_to_dicts" try to encode all metadata as json? get_net_from_db_by_id fails, when metadata is not json --> This is due to recent changes - all metadata is now encoded to json. The convert function for old pandahub versions cannot fix this yet. The pandahub version before this change is released to master. The convert function will then be updated on develop.
 
 
 **30.06.2022**
